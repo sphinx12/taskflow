@@ -269,3 +269,4 @@ The application is deployed on an **AWS EC2 Ubuntu 24.04 LTS** instance:
 * **Host Enterprise:** **Creto** (Tunisia)
 
 *Special thanks to the faculty of the Computer Science Department at ISET Sousse and the engineering team at Creto for their guidance and mentorship.*
+"Pipeline demonstration" 

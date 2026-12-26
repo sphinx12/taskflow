@@ -273,3 +273,4 @@ The application is deployed on an **AWS EC2 Ubuntu 24.04 LTS** instance:
 
 
 .
+.
